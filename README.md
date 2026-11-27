@@ -82,6 +82,10 @@ Each seed is executed separately so that all outputs can be stored safely under 
 directory in `exp/HAR/table8/`. The script also covers the newly implemented hybrid-delay model
 classes. To inspect the 18 commands without starting training, use:
 
+```bash
+python experiments/scripts/run_HAR_table8.py --dry-run
+```
+
 After all runs have completed, execute the first two cells of
 `notebooks/compare_HAR_recurrent.ipynb`. They automatically select the latest Table 8 run,
 aggregate the three seeds with the population standard deviation, and export the reconstructed
