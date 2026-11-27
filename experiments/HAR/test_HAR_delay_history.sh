@@ -2,8 +2,8 @@
 # Deuxieme experience : axonal, hybride recurrent, synaptique ; une seed chacun.
 # Delais sauvegardes apres 10, 20, 30... epoques (indices fichiers 0009, 0019...).
 # Les hyperparametres, dont delay_std_init, viennent de configs/perf_HAR.py.
-# bash experiments/scripts/test_HAR_delay_history.sh
-# Apercu : DRY_RUN=1 bash experiments/scripts/test_HAR_delay_history.sh
+# bash experiments/HAR/test_HAR_delay_history.sh
+# Apercu : DRY_RUN=1 bash experiments/HAR/test_HAR_delay_history.sh
 set -euo pipefail
 cd "$(dirname "${BASH_SOURCE[0]}")/../.."
 

@@ -1,10 +1,10 @@
 """Run the 18 HAR experiments used for the six configurations of Table 8.
 
 Preview commands:
-    python experiments/scripts/run_HAR_table8.py --dry-run
+    python experiments/HAR/run_HAR_table8.py --dry-run
 
 Run all experiments:
-    python experiments/scripts/run_HAR_table8.py
+    python experiments/HAR/run_HAR_table8.py
 
 Every seed is launched separately because ``experiments/train.py --out``
 designates one run directory. Results are grouped below one timestamped folder.

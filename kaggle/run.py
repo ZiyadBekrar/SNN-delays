@@ -6,7 +6,7 @@ workflow rewrites ``REPO_URL`` and ``COMMIT`` below with ``sed`` before
 ``kaggle kernels push`` (``REPO_URL`` from the fork's own ``github.repository``,
 so each fork tests its own code; ``COMMIT`` to the exact pushed commit). It
 clones that repo at that commit, installs only the packages Kaggle's image
-lacks (never torch), and runs ``experiments/compare_mem_delays.py`` on the GPU,
+lacks (never torch), and runs ``experiments/TOY/compare_mem_delays.py`` on the GPU,
 writing every artifact under ``/kaggle/working`` so the workflow can download it.
 """
 
@@ -74,7 +74,7 @@ def main():
 
     # 5. Run the comparison on the GPU.
     env = dict(os.environ, MPLBACKEND="Agg")
-    sh(sys.executable, os.path.join(CHECKOUT, "experiments", "compare_mem_delays.py"),
+    sh(sys.executable, os.path.join(CHECKOUT, "experiments", "TOY", "compare_mem_delays.py"),
        "--device", "cuda", "--out", RESULTS, env=env)
 
     print("\n=== comparison.json ===", flush=True)

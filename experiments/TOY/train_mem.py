@@ -1,8 +1,8 @@
 """Train on fixed random labels and plot training loss and final training accuracy.
 
-python experiments/train_mem.py
-python experiments/train_mem.py --task-type spatial --hidden-layers 64,64 --seed 1
-python experiments/train_mem.py --model SNN_vanilla_recurrent --num-samples 256
+python experiments/TOY/train_mem.py
+python experiments/TOY/train_mem.py --task-type spatial --hidden-layers 64,64 --seed 1
+python experiments/TOY/train_mem.py --model SNN_vanilla_recurrent --num-samples 256
 """
 
 import argparse
@@ -13,7 +13,7 @@ from datetime import datetime
 from pathlib import Path
 import sys
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 sys.path[:0] = [str(ROOT), str(ROOT / "src")]
 os.environ.setdefault("MPLCONFIGDIR", str(ROOT / "exp" / ".matplotlib"))
 

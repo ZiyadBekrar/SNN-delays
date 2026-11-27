@@ -1,9 +1,9 @@
 #!/usr/bin/env bash
 # HAR : delais feedforward appris axonaux, synaptiques et hybrides.
 # 3 modeles x 3 seeds = 9 runs, avec les hyperparametres de configs/perf_HAR.py.
-# bash experiments/scripts/test_HAR_feedforward.sh
-# Apercu : DRY_RUN=1 bash experiments/scripts/test_HAR_feedforward.sh
-# Test court : SEEDS=0 SMOKE=1 bash experiments/scripts/test_HAR_feedforward.sh
+# bash experiments/HAR/test_HAR_feedforward.sh
+# Apercu : DRY_RUN=1 bash experiments/HAR/test_HAR_feedforward.sh
+# Test court : SEEDS=0 SMOKE=1 bash experiments/HAR/test_HAR_feedforward.sh
 set -euo pipefail
 cd "$(dirname "${BASH_SOURCE[0]}")/../.."
 

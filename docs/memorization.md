@@ -5,7 +5,7 @@ the network class, e.g. a synaptic-feedforward-delay or axonal-recurrent-delay
 network; see `src/delrec/networks.py` for the full list):
 
 ```bash
-.venv/bin/python experiments/train_mem.py
+.venv/bin/python experiments/TOY/train_mem.py
 ```
 
 The default temporal task has 128 fixed samples, 16 input neurons, 32 time
@@ -17,11 +17,11 @@ random current vector throughout the sequence. Both use the supplied
 Examples for comparing configurations:
 
 ```bash
-.venv/bin/python experiments/train_mem.py --task-type spatial
-.venv/bin/python experiments/train_mem.py --hidden-layers 64,64 --num-samples 256
-.venv/bin/python experiments/train_mem.py --model SNN_vanilla_recurrent
-.venv/bin/python experiments/train_mem.py --model SNN_synaptic_feedforward_delays --seed 1
-.venv/bin/python experiments/train_mem.py --epochs 300 --readout last
+.venv/bin/python experiments/TOY/train_mem.py --task-type spatial
+.venv/bin/python experiments/TOY/train_mem.py --hidden-layers 64,64 --num-samples 256
+.venv/bin/python experiments/TOY/train_mem.py --model SNN_vanilla_recurrent
+.venv/bin/python experiments/TOY/train_mem.py --model SNN_synaptic_feedforward_delays --seed 1
+.venv/bin/python experiments/TOY/train_mem.py --epochs 300 --readout last
 ```
 
 `--seed` controls model initialization and batch order; `--dataset-seed` controls
@@ -61,7 +61,7 @@ memorization of these samples, not generalization to new random labels.
 ## Delay parametrization x pathway (axonal / synaptic / hybrid, feedforward / recurrent)
 
 ```bash
-.venv/bin/python experiments/compare_mem_delays.py
+.venv/bin/python experiments/TOY/compare_mem_delays.py
 ```
 
 This trains six single-pathway models with the same topology from `perf_MEM.py`,
@@ -114,7 +114,7 @@ learning rates, and trainable parameter counts. Its generator is the standalone
 Delay diagnostics are disabled by default. Enable them with:
 
 ```bash
-.venv/bin/python experiments/compare_mem_delays.py --delay-diagnostics --delay-diagnostics-every 10
+.venv/bin/python experiments/TOY/compare_mem_delays.py --delay-diagnostics --delay-diagnostics-every 10
 ```
 
 When enabled, each model's `delay_diagnostics/` directory contains:
@@ -150,7 +150,7 @@ Supported overrides include `--epochs`, `--seed`, `--dataset-seed`,
 For example:
 
 ```bash
-.venv/bin/python experiments/compare_mem_delays.py --task-type spatial --seed 1
+.venv/bin/python experiments/TOY/compare_mem_delays.py --task-type spatial --seed 1
 ```
 
 ### Fixed random synaptic delays in the hybrids

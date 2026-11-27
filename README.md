@@ -33,18 +33,20 @@ axonal parameter count but recovers per-connection resolution: the effective del
 generalizes the axonal model exactly when every offset is zero. All experiments use leaky
 integrate-and-fire neurons.
 
-## TOI Task Experimentation
+## TOY Task Experimentation
+
+All TOY experiment scripts live under `experiments/TOY/`.
 
 Feedforward-only delay-parametrization comparison:
 
 ```bash
-python experiments/compare_mem_feedforward.py
+python experiments/TOY/compare_mem_feedforward.py
 ```
 
 Both feedforward and recurrent comparisons:
 
 ```bash
-python experiments/compare_mem_delays.py
+python experiments/TOY/compare_mem_delays.py
 ```
 
 All setup is done in `configs/perf_MEM.py`. The most important parameters to tune:
@@ -62,10 +64,12 @@ All setup is done in `configs/perf_MEM.py`. The most important parameters to tun
 
 ## Reproducing HAR Table 8
 
+All HAR experiment scripts live under `experiments/HAR/`.
+
 To reproduce the experiments used for Table 8 of the technical report, run:
 
 ```bash
-python experiments/scripts/run_HAR_table8.py
+python experiments/HAR/run_HAR_table8.py
 ```
 
 The script launches the six HAR configurations (feedforward and recurrent, each with axonal,
@@ -83,7 +87,7 @@ directory in `exp/HAR/table8/`. The script also covers the newly implemented hyb
 classes. To inspect the 18 commands without starting training, use:
 
 ```bash
-python experiments/scripts/run_HAR_table8.py --dry-run
+python experiments/HAR/run_HAR_table8.py --dry-run
 ```
 
 After all runs have completed, execute the first two cells of

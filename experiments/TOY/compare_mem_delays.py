@@ -13,7 +13,7 @@ models therefore start from identical initial outputs (asserted); the hybrids
 keep their own fixed random offsets, so they start from different effective
 delays by design.
 
-Run: python experiments/compare_mem_delays.py
+Run: python experiments/TOY/compare_mem_delays.py
 """
 
 import argparse

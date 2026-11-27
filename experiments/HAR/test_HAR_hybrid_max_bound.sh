@@ -1,10 +1,10 @@
 #!/usr/bin/env bash
 # Hybride recurrent appris : balayage de la borne inclusive des offsets synaptiques.
 # Par defaut : bornes 0/1/2/4/8, trois seeds d'entrainement 0/1/2 par borne.
-# bash experiments/scripts/test_HAR_hybrid_max_bound.sh
-# MAX_BOUNDS="0 2 4 8" SEEDS="0 1" DELAY_STD_INIT=0 bash experiments/scripts/test_HAR_hybrid_max_bound.sh
-# Apercu : DRY_RUN=1 bash experiments/scripts/test_HAR_hybrid_max_bound.sh
-# Test court : MAX_BOUNDS=4 SEEDS=0 SMOKE=1 bash experiments/scripts/test_HAR_hybrid_max_bound.sh
+# bash experiments/HAR/test_HAR_hybrid_max_bound.sh
+# MAX_BOUNDS="0 2 4 8" SEEDS="0 1" DELAY_STD_INIT=0 bash experiments/HAR/test_HAR_hybrid_max_bound.sh
+# Apercu : DRY_RUN=1 bash experiments/HAR/test_HAR_hybrid_max_bound.sh
+# Test court : MAX_BOUNDS=4 SEEDS=0 SMOKE=1 bash experiments/HAR/test_HAR_hybrid_max_bound.sh
 set -euo pipefail
 cd "$(dirname "${BASH_SOURCE[0]}")/../.."
 

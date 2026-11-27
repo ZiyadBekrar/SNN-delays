@@ -4,12 +4,12 @@
 # hybrides : 0..hybrid_offset_scale inclus (borne de perf_HAR.py).
 # Les poids restent appris. Meme distribution, pas necessairement meme tirage.
 # Par defaut : hybride seul, seed d'entrainement 0, offsets seeds 123/124/125.
-# Personnaliser : TRAIN_SEED=0 OFFSET_SEEDS="123 124 125" bash experiments/scripts/test_HAR_hybrid_zero.sh
-# Pour relancer aussi la reference : INCLUDE_SYNAPTIC=1 bash experiments/scripts/test_HAR_hybrid_zero.sh
-# bash experiments/scripts/test_HAR_hybrid_zero.sh
-# CUDA_VISIBLE_DEVICES=2 bash experiments/scripts/test_HAR_hybrid_zero.sh
-# Apercu : DRY_RUN=1 bash experiments/scripts/test_HAR_hybrid_zero.sh
-# Test court : OFFSET_SEEDS=123 SMOKE=1 bash experiments/scripts/test_HAR_hybrid_zero.sh
+# Personnaliser : TRAIN_SEED=0 OFFSET_SEEDS="123 124 125" bash experiments/HAR/test_HAR_hybrid_zero.sh
+# Pour relancer aussi la reference : INCLUDE_SYNAPTIC=1 bash experiments/HAR/test_HAR_hybrid_zero.sh
+# bash experiments/HAR/test_HAR_hybrid_zero.sh
+# CUDA_VISIBLE_DEVICES=2 bash experiments/HAR/test_HAR_hybrid_zero.sh
+# Apercu : DRY_RUN=1 bash experiments/HAR/test_HAR_hybrid_zero.sh
+# Test court : OFFSET_SEEDS=123 SMOKE=1 bash experiments/HAR/test_HAR_hybrid_zero.sh
 set -euo pipefail
 cd "$(dirname "${BASH_SOURCE[0]}")/../.."
 

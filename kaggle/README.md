@@ -3,7 +3,7 @@
 Every push to your fork makes GitHub Actions (`.github/workflows/kaggle-gpu.yml`)
 upload `kaggle/` as the Kaggle script kernel `<your-kaggle-username>/snn-delays-gpu`
 and run it on a GPU. The kernel clones your fork at the pushed commit and runs
-`experiments/compare_mem_delays.py --device cuda`.
+`experiments/TOY/compare_mem_delays.py --device cuda`.
 
 ## One-time setup
 

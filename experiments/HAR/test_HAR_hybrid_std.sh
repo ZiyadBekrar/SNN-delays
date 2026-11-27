@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 # Premiere experience : hybride recurrent appris, stds 0/1/2, seeds 0/1/2.
-# bash experiments/scripts/test_HAR_hybrid_std.sh
-# Apercu : DRY_RUN=1 bash experiments/scripts/test_HAR_hybrid_std.sh
-# Test court : SMOKE=1 bash experiments/scripts/test_HAR_hybrid_std.sh
+# bash experiments/HAR/test_HAR_hybrid_std.sh
+# Apercu : DRY_RUN=1 bash experiments/HAR/test_HAR_hybrid_std.sh
+# Test court : SMOKE=1 bash experiments/HAR/test_HAR_hybrid_std.sh
 set -euo pipefail
 cd "$(dirname "${BASH_SOURCE[0]}")/../.."
 

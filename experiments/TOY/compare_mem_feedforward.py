@@ -9,7 +9,7 @@ together:
     Hybrid FF    SNN_hybrid_feedforward_delays        (learned axonal delay + fixed random
                                                 per-synapse offset, d_ij = d_j + delta_ij)
 
-Run: python experiments/compare_mem_feedforward.py
+Run: python experiments/TOY/compare_mem_feedforward.py
 """
 
 import argparse

@@ -121,17 +121,17 @@ Les lanceurs présents dans le dépôt permettent de reconstruire les familles d
 
 | Expérience | Script ou option |
 |---|---|
-| Trois modèles feedforward, graines 0/1/2 | `experiments/scripts/test_HAR_feedforward.sh` |
+| Trois modèles feedforward, graines 0/1/2 | `experiments/HAR/test_HAR_feedforward.sh` |
 | Complément des runs feedforward et relance de l’hybride récurrent | `experiments/scripts/finish_HAR.py` |
-| Hybride à partie axonale nulle et gelée | `experiments/scripts/test_HAR_hybrid_zero.sh` |
+| Hybride à partie axonale nulle et gelée | `experiments/HAR/test_HAR_hybrid_zero.sh` |
 | Hybride sans décalages synaptiques | `--hybrid-max-synaptic-delay 0` dans `experiments/train.py` |
-| Variation de l’initialisation axonale | `experiments/scripts/test_HAR_hybrid_std.sh` |
-| Historique comparé des délais récurrents | `experiments/scripts/test_HAR_delay_history.sh` |
+| Variation de l’initialisation axonale | `experiments/HAR/test_HAR_hybrid_std.sh` |
+| Historique comparé des délais récurrents | `experiments/HAR/test_HAR_delay_history.sh` |
 
 Pour couvrir les quatre initialisations des slides avec le lanceur actuel, il faut explicitement étendre sa liste par défaut, qui ne contient que 0, 1 et 2 :
 
 ```bash
-STDS="0 1 2 3" bash experiments/scripts/test_HAR_hybrid_std.sh
+STDS="0 1 2 3" bash experiments/HAR/test_HAR_hybrid_std.sh
 ```
 
 Pour l’ablation sans décalages, une commande explicite est :
@@ -157,4 +157,4 @@ Avant intégration définitive au rapport, trois points du support doivent être
 - L’hybride récurrent global atteint 82,855 ± 0,537 %, tandis que la condition d’initialisation 3 atteint 82,558 ± 0,614 %. Ces agrégats sont conservés séparément ici ; leur provenance ne doit pas être supposée identique.
 - La nature des répétitions de l’ablation fixe doit être précisée : graines d’apprentissage, graines des décalages, ou variation des deux. Le lanceur actuel varie par défaut uniquement les décalages hybrides et n’exécute la référence synaptique que si `INCLUDE_SYNAPTIC=1`.
 
-Sources locales : `docs/SNN-etude-de-cas.pdf`, diapositives 5–18 ; `configs/perf_HAR.py` ; `src/delrec/datasets/wisdm.py` et `loaders.py` ; `src/delrec/networks.py` ; `src/delrec/delay_layers.py` ; `src/delrec/training/har.py` ; `src/delrec/utils.py` ; `experiments/train.py` ; lanceurs de `experiments/scripts/`.
+Sources locales : `docs/SNN-etude-de-cas.pdf`, diapositives 5–18 ; `configs/perf_HAR.py` ; `src/delrec/datasets/wisdm.py` et `loaders.py` ; `src/delrec/networks.py` ; `src/delrec/delay_layers.py` ; `src/delrec/training/har.py` ; `src/delrec/utils.py` ; `experiments/train.py` ; lanceurs de `experiments/HAR/`.
